@@ -1,0 +1,48 @@
+# ============================================================
+#  FrozenMap — .gitignore
+# ============================================================
+
+# --- Setup local (ne pas versionner) ---
+.setup_done
+
+# --- Fichiers compilés (générés par BUILD.bat) ---
+src/maps/*.bsp
+src/maps/*.aas
+src/maps/*.srf
+src/maps/*.prt
+src/maps/*.pts
+src/maps/*.lin
+src/maps/*.surface
+src/maps/*.tga
+
+# --- Fichiers temporaires build ---
+_tmp_*/
+_tmp_*.md
+_tmp_*.txt
+*.tmp
+
+# --- Distribution (les pk3 ne vont pas sur git) ---
+dist/
+
+# --- Minimap et lightmaps (générés en jeu ou à la compile) ---
+src/levelshots/*.tga
+
+# --- Logs de compile ---
+*.log
+*_BSP.txt
+*_VIS.txt
+*_RAD.txt
+
+# --- Fichiers backup Radiant ---
+*.map.bak
+*.bak
+
+# --- OS ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Éditeur ---
+.vscode/
+*.suo
+*.user
