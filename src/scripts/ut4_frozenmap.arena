@@ -1,0 +1,5 @@
+{
+map        "ut4_frozenmap"
+longname   "FrozenMap"
+type       "ut_ffa ut_team"
+}
